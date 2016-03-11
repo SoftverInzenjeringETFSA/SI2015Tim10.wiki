@@ -19,6 +19,6 @@ Ovo je početna stranica projekta **Tima 10** iz predmeta **"Softver inženjerin
 
 --------------------------------------------------
 ##Dokumenti: 
-**Projektni zadatak 1:** [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dokumentacija/Intervju.pdf)
+**Projektni zadatak 1:** [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dokumentacija/Intervju.pdf) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/raw/master/Dokumentacija/Intervju.pdf))
 
-**Projektni zadatak 2:** [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dokumentacija/SI-ponuda.pdf) 
+**Projektni zadatak 2:** [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dokumentacija/SI-ponuda.pdf) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/raw/master/Dokumentacija/SI-ponuda.pdf))
