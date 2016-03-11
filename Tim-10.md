@@ -2,7 +2,7 @@
 
 Ovo je početna stranica Tima 10 iz predmeta "Softverski inženjering", 6. semestar Elektrotehničkog fakulteta u Sarajevu
 
-Tema: Helpdesk
+Tema: Helpdesk  
 Akademska godina: 2015/2016
 
 ## Članovi tima:
