@@ -1,1 +1,24 @@
-Welcome to the SI2015Tim10 wiki!
+# Dobrodošli na SI2015Tim10 wiki!
+
+Ovo je početna stranica projekta **Tima 10** iz predmeta **"Softver inženjering"**, 6. semestar Elektrotehničkog fakulteta u Sarajevu.
+
+***Tema***: Helpdesk
+
+***Akademska godina***: 2015/2016
+
+
+##Članovi tima:
+ * Pešković Mirela
+ * Pezić Enver
+ * Salošević Ammar
+ * Šehić Emin  
+ * Špica Amela
+ * Velija Almedin
+
+
+
+--------------------------------------------------
+##Dokumenti: 
+**Projektni zadatak 1:** [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dokumentacija/Intervju.pdf)
+
+**Projektni zadatak 2:** [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dokumentacija/SI-ponuda.pdf) 
