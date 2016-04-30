@@ -28,3 +28,5 @@ Ovo je početna stranica projekta **Tima 10** iz predmeta **"Softver inženjerin
 **Projektni zadatak 3:** [Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Projektni zadatak 3/Dizajn-sistema.pdf) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/raw/master/Projektni zadatak 3/Dizajn-sistema.pdf))
 
 **Projektni zadatak 3:** [SRS ispravka](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Projektni zadatak 3/SRSIspravka.pdf) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/raw/master/Projektni zadatak 3/SRSIspravka.pdf))
+
+[SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Dizajn Sistema Finalna.pdf) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/raw/master/Dizajn Sistema Finalna.pdf))
