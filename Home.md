@@ -35,3 +35,12 @@ Ovo je početna stranica projekta **Tima 10** iz predmeta **"Softver inženjerin
 
 **Projektni zadatak 3:** [Dizajn korisničkog interfejsa kod]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim10.git) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/archive/master.zip))
+
+**Projektni zadatak 4:** [Uputstvo za instalaciju Aplikacije]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim10.git) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/Uputstvo-za-instalaciju-Help-deska.docx?raw=true))
+
+
+**Projektni zadatak 4:** [Aplikacija SiDesk]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim10.git) ([download](https://github.com/SoftverInzenjeringETFSA/SI2015Tim10/blob/master/SiDesk%20instalacija.rar?raw=true))
+
+
